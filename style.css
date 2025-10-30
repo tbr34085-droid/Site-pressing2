@@ -1,0 +1,564 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+#conteneur-body{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background-color: #3a3238;
+    color: #f5e3e0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+
+.nav-p{
+margin-left: 18px; 
+font-size: 2em; 
+color: #D282A6; 
+font-weight: bold;
+}
+
+header nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%; 
+    height: 100px;  
+}
+
+.burger{
+    font-size: 1.8em;
+    background: none;
+    border: none;
+    color: #F5E3E0;
+    cursor: pointer;
+    margin-left: 150px;
+}
+
+
+nav ul{
+     display: none;
+    /*display: flex;*/
+    /*flex-direction: column;
+    position: absolute;
+    width: 100%;
+    height: 110px;
+    margin-left: -100%;
+    background-color: rgb(255, 255, 255, 0.20);
+    backdrop-filter: blur(7px);
+    justify-content: space-between;*/
+    align-items: center;
+    list-style-type: none;
+    gap: 8px;
+}
+
+.nav-links.active{
+    display: flex;
+}
+
+
+
+a{
+    text-decoration: none;
+    color: #f5e3e0;
+
+}
+#Contact-US{
+    background-color: #d282a6;
+    color: #f5e3e0;
+    border-radius: 16px;
+    width: 150px;
+    height: 60px;
+    margin-right: 4px ;
+    font-size: 1.2em; 
+    border: none;
+}
+
+ /*  Section Accueil */
+
+.sect{
+      margin-left: 17px;
+}
+
+ #Acceuil{
+  margin-top: 53px;
+}
+
+ h1{
+    font-size: 32px;
+    /* width: auto; 
+     height: 40px;*/
+
+    min-width: 100px; 
+    min-height: 20px; 
+    width: 70%; 
+    height: auto; 
+    /*max-width: 100%;*/
+}
+.Acceuil-p1{
+    /*width: auto; 
+    height: auto;*/
+    font-size: 13px;
+    color: #D282A6;
+
+    min-width: 100px; 
+    min-height: 20px; 
+    width: 50%; 
+    height: auto; 
+}
+
+.Acceuil-p2{
+    font-size: 20px;
+
+    margin-top: 30px; 
+    margin-bottom: 30px;
+    min-width: 100px; 
+    min-height: 150px; 
+    width: 100%; 
+    height: 10%; 
+}
+
+
+.Acceuil-p3{
+    color: #F5E3E0; 
+    font-size: 32px;
+    margin-top: 29px; 
+    margin-left: 70px;
+}
+
+
+ .Acceuil-div{
+    /*display: flex;
+    justify-content: center;
+    margin-right: 100px;*/
+    width: 97%;
+    height: 50%;   
+    align-content: center;
+ }
+
+
+.Accueil-b1{
+     min-width: 200px; 
+     min-height: 20px; 
+     max-height: 300px;
+     width: 100%; 
+     height: 60%; 
+     max-width: 100%;
+     font-size: clamp(2.5em, 6vw, 7em);
+     padding: clamp(0.5em, 1vw, 0.8em)  clamp(1em, 2vw, 1.5em);
+     background-color: #D282A6;
+     color: white;
+    /* margin-left: 50px;*/
+     border-radius: 16px;
+     border: none;
+
+}
+
+ /*  Section Services */
+
+#Services{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 28px;
+    margin-top: 20px;
+}
+
+.image{
+    width: auto;
+    height: 389px; 
+    border-radius: 12px; 
+    margin-right: 16px;
+    background-position: center center; 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    color: #F5E3E0; 
+    font-size: 24px;
+    font-weight: bold; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    text-shadow: 0 0 16px black;
+    border: 3px  solid  #3a3238;
+    transition: all 0.5 ease;
+}
+.image:hover{
+    border: 3px  solid  #f5e3e0;
+}
+
+#Traitement-du-linge{
+     background-image: url(Traitement\ du\ linge.jpg);
+}
+
+#Repassage{
+    background-image: url(Repassage.jpg);
+}
+
+#Services-d-Hotel{
+      background-image: url(Services\ d\ Hotel.jpg);
+}
+
+#Ramassage-et-Livraison{
+    background-image: url(Ramassage\ et\ Livraison.jpg);
+}
+
+ /*  Section Donnees */
+#Donnees{
+    min-width: 100px;
+    width: auto;
+    height: 472px;
+    background-color: #F5E3E0;
+    border-radius: 12px; 
+    margin-top: 53px; 
+    color: #3a3238;
+    display: flex; 
+    justify-content: space-around; 
+    flex-direction: column; 
+    padding-left: 16px; 
+    margin-left: 25px;
+    margin-bottom: 20px;
+    margin-right: 25px;
+
+    /*#Donnees {
+    min-width: 500px;
+    width: auto;
+    height: 472px;
+    margin-right: 250px;
+}*/
+}
+
+.Donnees-div{
+    display: flex;
+    flex-direction: column; 
+    gap: 78px;
+}
+
+hr{
+   /* transform: rotate(180deg); 
+    width: 150px; 
+    border: 2px solid #3a3238; 
+    border-radius: 3px;*/
+  transform: rotate(180deg); 
+    min-width: 150px; 
+    width: 95%;
+    border: 2px solid #3a3238; 
+    border-radius: 3px;
+
+}
+
+span{
+    color: #D282A6;
+    font-size: 16px; 
+    font-weight: bold;
+}
+
+/*  Section Contact */
+
+.Contact-div{
+    display: flex; 
+    justify-content: space-around;
+}
+
+
+.Contact-div-p1{
+    width: 300px; 
+    height: 50px; 
+    font-size: 24px;
+}
+
+
+.Contact-div-p2-span{
+   color:#F5E3E0;
+}
+
+#Contact-div-p2-span1{
+     padding-bottom: 50px;
+     display: block;
+}
+
+.Contact-div-div1{
+    margin-right: 16px;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+#pieddepage{
+    text-align: center; 
+    margin-top: 90px; 
+    margin-bottom: 50px;
+    font-size: clamp(0.8em, 1.2vw, 1.5em);
+}
+
+.conteneur{
+   width: 100%;
+   height: auto;
+}
+
+   /* Taille 768px*/
+
+@media screen and (min-width: 768px) {
+
+.burger{
+    display: none;
+}
+    nav ul{
+    /* display: none;*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    gap: 30px;
+    font-size: 18px;
+}   
+
+.Acceuil-p2 {
+    height: 100px;
+}
+
+/*.Acceuil-p2 {
+    margin-top: 30px;
+    font-size: 20px;
+    width: auto;
+    height: 100px;
+}
+
+/*#Donnees {
+    min-width: 500px;
+    width: auto;
+    height: 472px;
+    margin-right: 250px;
+}*/
+
+}
+ 
+
+   /* Taille 1280px */
+@media screen and (min-width: 1280px) {
+
+ .nav-p{
+    font-size: 68px;
+ }
+      #Accueil{
+  margin-top: 30px;
+}
+ h1{
+    font-size: 64px;
+    width: 800px;
+    height: auto;
+}
+.Acceuil-p1 {
+    width: auto;
+    height: auto;
+    font-size: 26px;
+}
+
+ #Contact-US{
+    margin-right: 50px;
+    font-size: 48px; 
+   width: 340px;
+    height: 115px;
+       margin-top: 30px;
+
+ }
+    /*.burger{
+        display: none;
+    }*/
+ .Acceuil-div{
+    display: flex;
+    /*margin: 0 auto;*/
+    justify-content: center;
+    margin-right: 100px;
+ }
+ nav ul{
+    /* display: none;*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    gap: 60px;
+    font-size: 28px;
+}   
+
+.Accueil-b1 {
+      margin-top: 30px;
+}
+.Acceuil-p3 {
+    font-size: 48px;
+    margin-left: 400px;
+}
+.Acceuil-p2 {
+    /*    width: 1200px;
+    height: auto;*/
+    margin-top: 30px;
+    font-size: 32px;
+    width: 1200px;
+    height: auto;
+}
+
+#Services {
+    /*flex-direction: row;*/
+    justify-content: center;
+    gap: 14px;
+   /* margin-top: 20px;*/
+    /*flex-wrap: wrap;*/
+   /*overflow-x: auto;
+   scroll-behavior: smooth;
+   padding: 10px;*/
+}
+
+
+.image {
+    width: auto;
+    height: 600px;
+    margin-right: 50px;
+    border-radius: 12px;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #F5E3E0;
+    font-size: 32px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 0 0 16px black;
+    border: 3px solid #3a3238;
+    transition: all 0.5 ease;
+}
+#Donnees {
+    width: auto;
+    height: 550px;
+    /*margin-right: 250px;*/
+}
+/*hr{
+    transform: rotate(180deg); 
+    width: 715px; 
+    border: 2px solid #3a3238; 
+    border-radius: 3px;
+}*/
+.Contact-div-p1{
+    margin-top: 50px;
+}
+span{
+    font-size: 40px; 
+}
+
+.Donnees-div{
+      font-size: 28px; 
+}
+
+.Contact-div-p1 {
+    width: 300px;
+    height: 50px;
+    font-size: 42px;
+}
+}
+
+/* Taille 1440px */
+
+@media screen and (min-width: 1440px) {
+
+.nav-p{
+    font-size: 68px;
+}
+
+  #Accueil{
+  margin-top: 100px;
+}
+ .nav-p{
+    font-size: 68px;
+ }
+ #Contact-US{
+    width: 340px;
+    height: 100px;
+    margin-right: 50px;
+    font-size: 48px; 
+    margin-top: 30px;
+ }
+   nav ul{
+    /* display: none;*/
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style-type: none;
+    gap: 80px;
+    font-size: 32px;
+}   
+    
+
+ h1{
+    font-size: 64px;
+    width: 800px;
+    height: auto;
+}
+.Accueil-b1 {
+    font-size: 68px;
+ /* padding: 50px;*/
+}
+.Acceuil-p1 {
+    width: auto;
+    height: auto;
+    font-size: 26px;
+}
+.Acceuil-p3 {
+    font-size: 48px;
+    margin-left: 100px;
+}
+.Acceuil-p2 {
+    margin-top: 30px;
+    font-size: 40px;
+    width: 1200px;
+    height: auto;
+}
+
+#Services {
+    flex-direction: row;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.image {
+
+     width: 45%; 
+     height: auto; 
+     min-height: 600px;
+
+   /* width: auto;
+    min-width: 700px;
+    height: 500px;
+    margin-right: 50px;
+    border-radius: 12px;
+    font-size: 40px;*/
+
+}
+/*hr{
+    width: 1115px; 
+}*/
+span{
+    font-size: 40px; 
+}
+
+.Donnees-div{
+      font-size: 32px; 
+}
+
+#Donnees {
+    width: auto;
+    height: 550px;
+    /*margin-right: 250px;*/
+}
+
+.Contact-div-p1 {
+    width: 300px;
+    height: 50px;
+    font-size: 42px;
+}
+
+}
+
